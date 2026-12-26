@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ModgeDesign — Graphic Designer and Artist. Portfolio of selected works, capabilities and experience." />
+  <title>ModgeDesign — Portfolio</title>
+
+  <!-- Tab icon (favicon) -->
+  <link rel="icon" type="image/jpeg" href="assets/images/md3.jpg" />
+  <link rel="apple-touch-icon" href="assets/images/md3.jpg" />
+
+  <!-- Preload main fonts to avoid layout shift -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Roboto:wght@300;400;500;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Roboto:wght@300;400;500;700&display=swap" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ==================== HEADER ==================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="site-header__inner container">
+      <a href="#intro" class="logo" aria-label="ModgeDesign — home">Modge<span style="color: #4F8CE6;">Design</span><span class="logo__dot">.</span></a>
+
+      <nav class="nav" id="primaryNav" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#intro">Intro</a></li>
+          <li><a class="nav__link" href="#about">About</a></li>
+          <li><a class="nav__link" href="#services">Services</a></li>
+          <li><a class="nav__link" href="#works">Works</a></li>
+          <li><a class="nav__link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <ul class="socials socials--header" aria-label="Social links">
+        <li>
+          <a class="socials__link" href="#" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="socials__link" href="#" aria-label="X (Twitter)">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.24 2.25h3.31l-7.23 8.26L23 21.75h-6.66l-5.21-6.82-5.96 6.82H1.84l7.73-8.84L1 2.25h6.83l4.71 6.23 5.7-6.23Zm-1.16 17.52h1.83L7.01 4.13H5.05l12.03 15.64Z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="socials__link" href="#" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16Zm0 3.68a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32Zm0 10.16a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm6.4-10.4a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0Z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="socials__link" href="#" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.44-2.13 2.93v5.68H9.36V9h3.41v1.56h.05c.48-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.55C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.72C24 .77 23.2 0 22.22 0Z"/></svg>
+          </a>
+        </li>
+      </ul>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="primaryNav">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" id="intro">
+      <div class="hero__photo-wrap" aria-hidden="true">
+        <!-- TODO: replace with your own low-key profile portrait -->
+        <img
+          class="hero__photo"
+          src="assets/images/fl.jpg"
+          alt=""
+          width="900"
+          height="1200"
+          loading="eager"
+        />
+        <span class="hero__dots"></span>
+      </div>
+
+      <div class="hero__content container">
+        <p class="hero__hello">Hello, I'm Joemari Roberto</p>   
+        <h1 class="hero__title">Graphic Designer &amp; Artist Based in the Philippines.</h1>
+      </div>
+
+      <a href="#about" class="hero__scroll">
+        <span class="hero__scroll-line" aria-hidden="true"></span>
+        <span>Scroll for more</span>
+      </a>
+    </section>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section class="about section" id="about">
+      <div class="container">
+        <p class="section-label section-label--left reveal">About Me.</p>
+
+        <div class="about__grid">
+          <div class="about__col about__col--lead reveal">
+            <p class="about__lead">I'm a graphic designer who enjoys turning ideas into meaningful visual experiences. From branding and logo design to social media graphics and promotional materials, I create designs that communicate clearly, capture attention, and help bring a brand's identity to life.</p>
+            <p>My approach combines creativity, thoughtful layouts, colors, and typography to produce visuals that are both engaging and purposeful. I enjoy exploring different styles, experimenting with creative concepts, and finding the right visual direction for every project.</p>
+          </div>
+          <div class="about__col reveal">
+            <p>Beyond graphic design, my background in Information Technology and interest in UI/UX allow me to bring a different perspective to my creative process. I value both visual appeal and functionality, creating work that looks good while serving its purpose.</p>
+            <p>I'm always open to learning, exploring new ideas, and collaborating on creative projects. Let's turn your ideas into something visually meaningful..</p>
+          </div>
+        </div>
+
+        <div class="about__actions reveal">
+          <a href="#contact" class="btn btn--outline">Hire Me</a>
+          <!-- TODO: point this to your real CV file, e.g. assets/JohnDoe-CV.pdf -->
+          <a href="https://drive.google.com/file/d/18Dx6d7upzqpEZIohECr48UVcRA98WcBI/view?usp=sharing " target="_blank" class="btn btn--solid" download>Download CV</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== WORK & EDUCATION ==================== -->
+    <section class="work-edu section" id="work-education" aria-labelledby="workEduLabel">
+      <div class="container">
+        <p class="section-label section-label--left reveal" id="workEduLabel">Work &amp; Education</p>
+
+        <div class="timeline">
+          <!-- Work column -->
+          <div class="timeline__col reveal">
+            <div class="timeline__badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M10 2h4a2 2 0 0 1 2 2v2h4a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-4v2a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4V4a2 2 0 0 1 2-2Zm0 4v2h4V6h-4ZM4 10v8h16v-8H4Z"/></svg>
+            </div>
+            <ul class="timeline__list">
+              <li class="timeline__item">
+                <p class="timeline__date">March 2026 - November 2026</p>
+                <h3 class="timeline__title">Junior System Analyst I</h3>
+                <p class="timeline__subtitle">NSPIRE</p>
+                <p align="justify" class="timeline__text">Analyze business processes and gather requirements from internal and external stakeholders to define project scope, system goals, and functional requirements. Design system architecture, workflows, user interfaces, and prototypes while working closely with developers, programmers, testers, and end users throughout the system development lifecycle. Translate technical specifications into clear and understandable requirements, develop system documentation and process flows, and assist with testing, implementation, troubleshooting, and system improvements to ensure solutions effectively meet business and user needs.</p>
+              </li>
+              <li class="timeline__item">
+                <p class="timeline__date">July 2025 - March 2026</p>
+                <h3 class="timeline__title">SSD Staff</h3>
+                <p class="timeline__subtitle">BGI</p>
+                <p align="justify" class="timeline__text">Responsible for ensuring the accuracy and integrity of warehouse inventory records through systematic auditing and data encoding. Conducts physical inventory counts, verifies receipt amounts, and updates records in the warehouse management system. Manages and monitors incoming and return slips to maintain proper documentation and stock control. Contributes to efficient warehouse operations by ensuring all data is accurate, timely, and aligned with company standards.</p>
+              </li>
+              <li class="timeline__item">
+                <p class="timeline__date">August 2022 - September 2022</p>
+                <h3 class="timeline__title">ICT Intern</h3>
+                <p class="timeline__subtitle">Academy of East Asia</p>
+                <p align="justify" class="timeline__text">Captured and edited student ID photos for official documentation, diagnosed and repaired computers, designed promotional graphics, and provided technical support for educational technology. Collaborated on event setups, ensuring seamless multimedia operations while maintaining professionalism and effective communication with students, faculty, and staff.</p>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Education column -->
+          <div class="timeline__col reveal">
+            <div class="timeline__badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3ZM5 13.18V17c0 1.66 3.13 3 7 3s7-1.34 7-3v-3.82l-7 3.82-7-3.82Z"/></svg>
+            </div>
+            <ul class="timeline__list">
+              <li class="timeline__item">
+                <p class="timeline__date">September 2020 - July 2024</p>
+                <h3 class="timeline__title">Eastwoods Professional College of Science and Technology</h3>
+                <p class="timeline__subtitle">Bachelor of Science in Information Technology</p>
+                <p class="timeline__text">Focused on Web Development and Creative Technology.</p>
+              </li>
+              <li class="timeline__item">
+                <p class="timeline__date">August 2023 - August 2028</p>
+                <h3 class="timeline__title">TESDA Certificate</h3>
+                <p class="timeline__subtitle">Visual Graphic Design NCIII</p>
+                <p class="timeline__text">Studied visual communication, branding, typography and the foundations of graphic design.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CAPABILITIES ==================== -->
+    <section class="capabilities section" id="services">
+      <div class="capabilities__bg" aria-hidden="true"></div>
+      <div class="container capabilities__inner">
+        <p class="section-label section-label--center reveal">Capabilities</p>
+        <h2 class="section-title section-title--center reveal">My passion and goal is to help you make your business standout.</h2>
+
+        <ul class="capabilities__grid">
+          <li class="capability reveal">
+            <span class="capability__num">01.</span>
+            <h3 class="capability__title">Logo Design</h3>
+            <p class="capability__text">Distinctive logo concepts that reflect a brand's personality, values, and visual direction.</p>
+          </li>
+          <li class="capability reveal">
+            <span class="capability__num">02.</span>
+            <h3 class="capability__title">Social Media Design</h3>
+            <p class="capability__text">Custom artwork and visual storytelling tailored to your product and audience.</p>
+          </li>
+          <li class="capability reveal">
+            <span class="capability__num">03.</span>
+            <h3 class="capability__title">Brand Identity</h3>
+            <p class="capability__text">Logos, systems and guidelines that give your brand a clear, consistent voice.</p>
+          </li>
+          <li class="capability reveal">
+            <span class="capability__num">04.</span>
+            <h3 class="capability__title">Web Design</h3>
+            <p class="capability__text">Websites and Landing Page that balance beauty with real usability.</p>
+          </li>
+          <li class="capability reveal">
+            <span class="capability__num">05.</span>
+            <h3 class="capability__title">UI/UX Design</h3>
+            <p class="capability__text">Clean interface layouts, wireframes, and prototypes focused on usability and thoughtful user experiences.</p>
+          </li>
+          <li class="capability reveal">
+            <span class="capability__num">06.</span>
+            <h3 class="capability__title">Digital & Creative Design</h3>
+            <p class="capability__text">Visual concepts, digital graphics, and creative compositions that bring ideas to life through design.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ==================== CTA BAND ==================== -->
+    <section class="cta-band" aria-labelledby="ctaTitle">
+      <div class="container cta-band__inner reveal">
+        <h2 class="cta-band__title" id="ctaTitle">Have a project in mind?</h2>
+        <p class="cta-band__text">Tell me about it and let's make something great together.</p>
+        <a href="#contact" class="btn btn--brand">Get Started</a>
+      </div>
+    </section>
+
+    <!-- ==================== SELECTED WORKS ==================== -->
+    <section class="works section" id="works">
+      <div class="container">
+        <p class="section-label section-label--center reveal">Selected Works</p>
+        <h2 class="section-title section-title--center reveal">Here are some of my selected works I have done lately. Feel free to check them out.</h2>
+
+        <div class="works__grid">
+          <!-- Left column -->
+          <div class="works__col works__col--left">
+            <article class="card reveal" data-project="modgedesign-logo" tabindex="0" role="button" aria-label="View ModgeDesign Logo project">
+              <div class="card__media">
+                <!-- TODO: replace with your own image -->
+                <img src="assets/images/md1.jpg" alt="ModgeDesign logo design on a tall poster" width="700" height="900" loading="lazy" />
+                <span class="card__overlay" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M10 4H4v6h2V7.41l5.29 5.3-1.41 1.41L4.59 8.83 4 9.41V4H4V4Zm4 16h6v-6h-2v2.59l-5.29-5.3 1.41-1.41 5.29 5.29L20 14.59V20h-6Z"/></svg>
+                </span>
+              </div>
+              <p class="card__caption"><span class="card__title">ModgeDesign Logo</span> <span class="card__category">Logo Design</span></p>
+            </article>
+
+            <article class="card reveal" data-project="BroLine-logo" tabindex="0" role="button" aria-label="View Woodcraft project">
+              <div class="card__media">
+                <img src="assets/images/bl1.jpg" alt="..." width="700" height="700" loading="lazy" />
+                <span class="card__overlay" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M10 4H4v6h2V7.41l5.29 5.3-1.41 1.41L4.59 8.83 4 9.41V4H4V4Zm4 16h6v-6h-2v2.59l-5.29-5.3 1.41-1.41 5.29 5.29L20 14.59V20h-6Z"/></svg>
+                </span>
+              </div>
+              <p class="card__caption"><span class="card__title">BroLine Logo</span> <span class="card__category">Logo Design</span></p>
+            </article>
+
+            <article class="card reveal" data-project="mn-logo" tabindex="0" role="button" aria-label="View Mahihinang Nilalang Logo Design project">
+              <div class="card__media">
+                <img src="assets/images/mn1.jpg" alt="Mahihinang Nilalang logo design" width="700" height="820" loading="lazy" />
+                <span class="card__overlay" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M10 4H4v6h2V7.41l5.29 5.3-1.41 1.41L4.59 8.83 4 9.41V4H4V4Zm4 16h6v-6h-2v2.59l-5.29-5.3 1.41-1.41 5.29 5.29L20 14.59V20h-6Z"/></svg>
+                </span>
+              </div>
+              <p class="card__caption"><span class="card__title">Mahihinang Nilalang Logo Design</span> <span class="card__category">Logo Design</span></p>
+            </article>
+
+            <article class="card reveal" data-project="PC" tabindex="0" role="button" aria-label="View Perspective Creation Logo Design project">
+              <div class="card__media">
+                <img src="assets/images/PC1.jpg" alt="---" width="700" height="820" loading="lazy" />
+                <span class="card__overlay" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M10 4H4v6h2V7.41l5.29 5.3-1.41 1.41L4.59 8.83 4 9.41V4H4V4Zm4 16h6v-6h-2v2.59l-5.29-5.3 1.41-1.41 5.29 5.29L20 14.59V20h-6Z"/></svg>
+                </span>
+              </div>
+              <p class="card__caption"><span class="card__title">Perspective Creation Logo Design</span> <span class="card__category">Logo Design</span></p>
+            </article>
+
+            <article class="card reveal" data-project="amianan" tabindex="0" role="button" aria-label="View Amianan Logo Design project">
+              <div class="card__media">
+                <img src="/assets/images/amianan.jpg" alt="Amianan logo design" width="700" height="820" loading="lazy" />
+                <span class="card__overlay" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M10 4H4v6h2V7.41l5.29 5.3-1.41 1.41L4.59 8.83 4 9.41V4H4V4Zm4 16h6v-6h-2v2.59l-5.29-5.3 1.41-1.41 5.29 5.29L20 14.59V20h-6Z"/></svg>
+                </span>
+              </div>
+              <p class="card__caption"><span class="card__title">Amianan Logo Design</span> <span class="card__category">Logo Design</span></p>
+            </article>
+
+             <article class="card reveal" data-project="atd" tabindex="0" role="button" aria-label="View Attendance Discord Logo Design project">
+              <div class="card__media">
+                <img src="/assets/images/atd.png" alt="Amianan logo design" width="700" height="820" loading="lazy" />
+                <span class="card__overlay" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M10 4H4v6h2V7.41l5.29 5.3-1.41 1.41L4.59 8.83 4 9.41V4H4V4Zm4 16h6v-6h-2v2.59l-5.29-5.3 1.41-1.41 5.29 5.29L20 14.59V20h-6Z"/></svg>
+                </span>
+              </div>
+              <p class="card__caption"><span class="card__title">Attendance Discord Logo Design</span> <span class="card__category">Logo Design</span></p>
+            </article>
+
+            <article class="card reveal" data-project="pastriefy" tabindex="0" role="button" aria-label="View pastriefy project">
+              <div class="card__media">
+                <img src="/assets/images/pastriefy.jpg" alt="..." width="700" height="860" loading="lazy" />
+                <span class="card__overlay" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M10 4H4v6h2V7.41l5.29 5.3-1.41 1.41L4.59 8.83 4 9.41V4H4V4Zm4 16h6v-6h-2v2.59l-5.29-5.3 1.41-1.41 5.29 5.29L20 14.59V20h-6Z"/></svg>
+                </span>
+              </div>
+              <p class="card__caption"><span class="card__title">Pastriefy Logo Design</span> <span class="card__category">Logo Design</span></p>
+            </article>
+
+            <article class="card reveal" data-project="perfumeshop" tabindex="0" role="button" aria-label="View Perfume Shop Logo project">
+              <div class="card__media">
+                <img src="/assets/images/perfumeshop.jpg" alt="Perfume Shop logo design" width="700" height="820" loading="lazy" />
+                <span class="card__overlay" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M10 4H4v6h2V7.41l5.29 5.3-1.41 1.41L4.59 8.83 4 9.41V4H4V4Zm4 16h6v-6h-2v2.59l-5.29-5.3 1.41-1.41 5.29 5.29L20 14.59V20h-6Z"/></svg>
+                </span>
+              </div>
+              <p class="card__caption"><span class="card__title">Perfume Shop Logo</span> <span class="card__category">Logo Design</span></p>
+            </article>
+
+            <article class="card reveal" data-project="inked" tabindex="0" role="button" aria-label="View Inked Static Post project">
+              <div class="card__media">
+                <img src="/assets/images/i1.png" alt="Inked static post design" width="700" height="820" loading="lazy" />
+                <span class="card__overlay" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M10 4H4v6h2V7.41l5.29 5.3-1.41 1.41L4.59 8.83 4 9.41V4H4V4Zm4 16h6v-6h-2v2.59l-5.29-5.3 1.41-1.41 5.29 5.29L20 14.59V20h-6Z"/></svg>
+                </span>
+              </div>
+              <p class="card__caption"><span class="card__title">Social Media Static Post</span> <span class="card__category">Static Post Design</span></p>
+            </article>
+            
+          </div>
+          
+
+          <!-- Right column (offset down) -->
+          <div class="works__col works__col--right">
+            <article class="card reveal" data-project="sadnesskills" tabindex="0" role="button" aria-label="View Sadnesskills project">
+              <div class="card__media">
+                <img src="assets/images/sadnesskills.jpg" alt="Sadnesskills camera branding stationery flat lay" width="700" height="760" loading="lazy" />
+                <span class="card__overlay" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M10 4H4v6h2V7.41l5.29 5.3-1.41 1.41L4.59 8.83 4 9.41V4H4V4Zm4 16h6v-6h-2v2.59l-5.29-5.3 1.41-1.41 5.29 5.29L20 14.59V20h-6Z"/></svg>
+                </span>
+              </div>
+              <p class="card__caption"><span class="card__title">Sadnesskills Brutalism</span> <span class="card__category">Creative</span></p>
+            </article>
+
+            <article class="card reveal" data-project="auro-igs" tabindex="0" role="button" aria-label="View Auro IGS project">
+              <div class="card__media">
+                <img src="assets/images/IGS2.png" alt="Auro IGS social media design" width="700" height="700" loading="lazy" />
+                <span class="card__overlay" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M10 4H4v6h2V7.41l5.29 5.3-1.41 1.41L4.59 8.83 4 9.41V4H4V4Zm4 16h6v-6h-2v2.59l-5.29-5.3 1.41-1.41 5.29 5.29L20 14.59V20h-6Z"/></svg>
+                </span>
+              </div>
+              <p class="card__caption"><span class="card__title">Instagram Stories</span> <span class="card__category">Social Media Design</span></p>
+            </article>
+
+            <article class="card reveal" data-project="SMP" tabindex="0" role="button" aria-label="View SMP project">
+              <div class="card__media">
+                <img src="/assets/images/S2.png" alt="Fuji mountain landscape web design hero" width="700" height="860" loading="lazy" />
+                <span class="card__overlay" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M10 4H4v6h2V7.41l5.29 5.3-1.41 1.41L4.59 8.83 4 9.41V4H4V4Zm4 16h6v-6h-2v2.59l-5.29-5.3 1.41-1.41 5.29 5.29L20 14.59V20h-6Z"/></svg>
+                </span>
+              </div>
+              <p class="card__caption"><span class="card__title">Social Media Post Design</span> <span class="card__category">Static Post Design</span></p>
+            </article>
+
+            <article class="card reveal" data-project="SMP2" tabindex="0" role="button" aria-label="View SMP2 project">
+              <div class="card__media">
+                <img src="/assets/images/POST 2.png" alt="..." width="700" height="860" loading="lazy" />
+                <span class="card__overlay" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M10 4H4v6h2V7.41l5.29 5.3-1.41 1.41L4.59 8.83 4 9.41V4H4V4Zm4 16h6v-6h-2v2.59l-5.29-5.3 1.41-1.41 5.29 5.29L20 14.59V20h-6Z"/></svg>
+                </span>
+              </div>
+              <p class="card__caption"><span class="card__title">Social Media Post Design</span> <span class="card__category">Static Post Design</span></p>
+            </article>
+
+            <article class="card reveal" data-project="carouselpost1" tabindex="0" role="button" aria-label="View carouselpost1 project">
+              <div class="card__media">
+                <img src="/assets/images/1.png" alt="..." width="700" height="860" loading="lazy" />
+                <span class="card__overlay" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M10 4H4v6h2V7.41l5.29 5.3-1.41 1.41L4.59 8.83 4 9.41V4H4V4Zm4 16h6v-6h-2v2.59l-5.29-5.3 1.41-1.41 5.29 5.29L20 14.59V20h-6Z"/></svg>
+                </span>
+              </div>
+              <p class="card__caption"><span class="card__title">Carousel Post Design</span> <span class="card__category">Carousel Post Design</span></p>
+            </article>
+
+            <article class="card reveal" data-project="carouselpost2" tabindex="0" role="button" aria-label="View carouselpost2 project">
+              <div class="card__media">
+                <img src="/assets/images/c1.png" alt="..." width="700" height="860" loading="lazy" />
+                <span class="card__overlay" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M10 4H4v6h2V7.41l5.29 5.3-1.41 1.41L4.59 8.83 4 9.41V4H4V4Zm4 16h6v-6h-2v2.59l-5.29-5.3 1.41-1.41 5.29 5.29L20 14.59V20h-6Z"/></svg>
+                </span>
+              </div>
+              <p class="card__caption"><span class="card__title">Carousel Post Design</span> <span class="card__category">Carousel Post Design</span></p>
+            </article>
+
+             <article class="card reveal" data-project="out of breath" tabindex="0" role="button" aria-label="View outofbreath project">
+              <div class="card__media">
+                <img src="/assets/images/out of breath.png" alt="..." width="700" height="860" loading="lazy" />
+                <span class="card__overlay" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M10 4H4v6h2V7.41l5.29 5.3-1.41 1.41L4.59 8.83 4 9.41V4H4V4Zm4 16h6v-6h-2v2.59l-5.29-5.3 1.41-1.41 5.29 5.29L20 14.59V20h-6Z"/></svg>
+                </span>
+              </div>
+              <p class="card__caption"><span class="card__title">OUT OF BREATH</span> <span class="card__category">Creative Poster Design</span></p>
+            </article>
+
+            <article class="card reveal" data-project="steph" tabindex="0" role="button" aria-label="Steph Curry Poster project">
+              <div class="card__media">
+                <img src="/assets/images/curry poster.jpg" alt="Steph Curry poster design" width="700" height="820" loading="lazy" />
+                <span class="card__overlay" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M10 4H4v6h2V7.41l5.29 5.3-1.41 1.41L4.59 8.83 4 9.41V4H4V4Zm4 16h6v-6h-2v2.59l-5.29-5.3 1.41-1.41 5.29 5.29L20 14.59V20h-6Z"/></svg>
+                </span>
+              </div>
+              <p class="card__caption"><span class="card__title">Steph Curry Poster</span> <span class="card__category">Creative Poster Design</span></p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS ==================== -->
+    <!-- <section class="testimonials section" aria-labelledby="testimonialsLabel">
+      <div class="container">
+        <p class="section-label section-label--center reveal" id="testimonialsLabel">Kind Words</p>
+
+        <div class="slider reveal" id="testimonialSlider">
+          <div class="slider__viewport">
+            <ul class="slider__track" id="sliderTrack">
+              <li class="slide">
+                <blockquote class="slide__quote">“John has an rare ability to take a fuzzy idea and turn it into a brand that feels instantly, unmistakably right.”</blockquote>
+                <div class="slide__author">
+                  <img class="slide__avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&h=120&q=80" alt="Portrait of Tim Cook" width="120" height="120" loading="lazy" />
+                  <div>
+                    <p class="slide__name">Tim Cook</p>
+                    <p class="slide__role">CEO, Apple</p>
+                  </div>
+                </div>
+              </li>
+              <li class="slide">
+                <blockquote class="slide__quote">“Working with John felt like adding a co-founder. Thoughtful, fast and genuinely invested in the outcome.”</blockquote>
+                <div class="slide__author">
+                  <img class="slide__avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&h=120&q=80" alt="Portrait of Ada Lovelace" width="120" height="120" loading="lazy" />
+                  <div>
+                    <p class="slide__name">Ada Lovelace</p>
+                    <p class="slide__role">Founder, Analytical Engines</p>
+                  </div>
+                </div>
+              </li>
+              <li class="slide">
+                <blockquote class="slide__quote">“Every detail was considered. The site looks beautiful and, more importantly, our customers love using it.”</blockquote>
+                <div class="slide__author">
+                  <img class="slide__avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&h=120&q=80" alt="Portrait of Grace Hopper" width="120" height="120" loading="lazy" />
+                  <div>
+                    <p class="slide__name">Grace Hopper</p>
+                    <p class="slide__role">CTO, Navy Labs</p>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="slider__dots" id="sliderDots" role="tablist" aria-label="Choose testimonial"></div>
+        </div>
+      </div>
+    </section> -->
+
+    <!-- ==================== CONTACT ==================== -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <p class="section-label section-label--left reveal">Get In Touch</p>
+
+        <!-- TODO: replace email -->
+        <a class="contact__email reveal" href="mailto:jomdianoroberto@gmail.com">jomdianoroberto@gmail.com</a>
+
+        <p class="contact__lead reveal">I'm happy to connect, listen and help. Let's work together and build something awesome. Let's turn your idea to an even greater product. <a href="mailto:jomdianoroberto@gmail.com" class="contact__link">Email Me.</a></p>
+
+        <div class="contact__row reveal">
+          <div class="contact__block">
+            <p class="contact__label">Call Me</p>
+            <!-- TODO: replace phone -->
+            <a class="contact__value" href="tel:+10000000000">+63 956 003 9239</a>
+          </div>
+          <div class="contact__block">
+            <p class="contact__label">Social</p>
+            <p class="contact__value contact__social">
+              <!-- TODO: replace social URLs -->
+              <a href="https://www.facebook.com/jomdianoroberto/" target="_blank" rel="noopener noreferrer">Facebook</a> / <a href="https://x.com/jomroberto_" target="_blank" rel="noopener noreferrer">Twitter</a> / <a href="https://www.instagram.com/jomroberto_/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p class="site-footer__copy">&copy; <span id="year">2026</span> ModgeDesign. All rights reserved.</p>
+      <button class="to-top" id="toTop" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 5l7 7-1.41 1.41L13 8.83V20h-2V8.83l-4.59 4.58L5 12l7-7Z"/></svg>
+      </button>
+    </div>
+    <span class="site-footer__vertical" aria-hidden="true">Designed &amp; built with care</span>
+  </footer>
+
+  <!-- ==================== PROJECT MODAL ==================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal">
+      <button class="lightbox__close" id="lightboxClose" aria-label="Close project">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.3 5.71 12 12l6.3 6.29-1.41 1.42L10.59 13.41 4.3 19.71 2.89 18.3 9.17 12 2.89 5.71 4.3 4.29l6.29 6.3 6.29-6.3 1.42 1.42Z"/></svg>
+      </button>
+
+      <!-- Image slider -->
+      <div class="modal__slider" id="modalSlider">
+        <div class="modal__viewport">
+          <ul class="modal__track" id="modalTrack"></ul>
+        </div>
+        <button class="modal__nav modal__nav--prev" id="modalPrev" aria-label="Previous image">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12l4.58-4.59Z"/></svg>
+        </button>
+        <button class="modal__nav modal__nav--next" id="modalNext" aria-label="Next image">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8.59 16.59 10 18l6-6-6-6-1.41 1.41L13.17 12l-4.58 4.59Z"/></svg>
+        </button>
+        <div class="modal__dots" id="modalDots" role="tablist" aria-label="Project images"></div>
+      </div>
+
+      <!-- Details -->
+      <div class="modal__body">
+        <p class="modal__category" id="modalCategory"></p>
+        <h2 class="modal__title" id="modalTitle"></h2>
+        <p class="modal__desc" id="modalDesc"></p>
+        <a class="modal__link" id="modalLink" href="#" target="_blank" rel="noopener">View Live Project</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

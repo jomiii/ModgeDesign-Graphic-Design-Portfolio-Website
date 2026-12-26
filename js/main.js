@@ -213,7 +213,7 @@
       desc: "A creative poster design exploring the theme of breathlessness in space.",
       link: "https://www.behance.net/gallery/260360365/OUT-OF-BREATH",
       images: [
-        { src: "assets/images/out of breath.png", alt: "OUT OF BREATH poster design" }
+        { src: "assets/images/out of breath.jpg", alt: "OUT OF BREATH poster design" }
       ]
     },
     "amianan": {

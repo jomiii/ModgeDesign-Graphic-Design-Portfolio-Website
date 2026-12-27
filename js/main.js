@@ -124,7 +124,7 @@
     "modgedesign-logo": {
       title: "ModgeDesign Logo",
       category: "Logo Design",
-      desc: "A full visual identity for an urban property brand — logo, colour system, signage and print collateral built around a bold, architectural grid.",
+      desc: "A logo design for ModgeDesign.",
       link: "https://www.behance.net/gallery/227209019/Modge-Design-Logo-by-Modge-Design",
       images: [
         { src: "assets/images/md1.jpg", alt: "ModgeDesign logo design" },
@@ -135,7 +135,7 @@
     "BroLine-logo": {
       title: "BroLine Logo",
       category: "Logo Design",
-      desc: "A warm, editorial e-commerce experience for a handcrafted furniture studio, focused on rich imagery and a calm, minimal shopping flow.",
+      desc: "A logo design for BroLine.",
       link: "#",
       images: [
         { src: "assets/images/bl1.jpg", alt: "BroLine logo design" },
@@ -145,7 +145,7 @@
     "mn-logo": {
       title: "Mahihinang Nilalang Logo Design",
       category: "Logo Design",
-      desc: "A fast, responsive front-end build for a vintage camera shop, with a custom gallery, filtering and a streamlined checkout.",
+      desc: "A logo design for Mahihinang Nilalang Discord Server.",
       link: "#",
       images: [
         { src: "assets/images/mn1.jpg", alt: "Mahihinang Nilalang logo design" },
@@ -219,7 +219,7 @@
     "amianan": {
       title: "Amianan Logo Design",
       category: "Logo Design",
-      desc: "A creative poster design exploring the theme of breathlessness in space.",
+      desc: "A logo design for Amianan.",
       link: "https://www.behance.net/gallery/260489221/Amianan-Logo-by-ModgeDesign",
       images: [
         { src: "assets/images/amianan.jpg", alt: "Amianan logo design" }
@@ -228,7 +228,7 @@
     "atd": {
       title: "Attendance Discord Logo Design",
       category: "Logo Design",
-      desc: "A creative poster design exploring the theme of breathlessness in space.",
+      desc: "A logo design for Attendance Discord Server.",
       link: "https://www.behance.net/gallery/260490603/Attendance-Discord-Server-Logo-Design?platform=direct",
       images: [
         { src: "assets/images/atd.png", alt: "Attendance Discord logo design" }
